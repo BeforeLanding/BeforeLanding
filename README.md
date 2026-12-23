@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hi, I'm Qianrui 👋</h1>
+  <h1>Hi, I'm Jia Qianrui 👋</h1>
 </div>
 
 ---
